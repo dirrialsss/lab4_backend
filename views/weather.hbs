@@ -1,0 +1,10 @@
+{{> header}}
+<h2>{{weather.city}}, {{weather.country}}</h2>
+<img src="https://openweathermap.org/img/wn/{{weather.icon}}@2x.png">
+<p>{{weather.description}}</p>
+<p>Температура: {{weather.temperature}}°C</p>
+<p>Відчувається: {{weather.feels_like}}°C</p>
+<p>Вологість: {{weather.humidity}}%</p>
+<p>Вітер: {{weather.wind_speed}} м/с</p>
+
+{{> footer}}

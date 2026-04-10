@@ -1,0 +1,23 @@
+body { 
+    font-family: Arial; 
+    text-align: center; 
+    margin: 50px; 
+    background-color: #afb8d7;
+}
+nav a { 
+    margin: 10px; 
+    text-decoration: none; 
+    color: blue; 
+}
+img { width: 80px; }
+.container { 
+    max-width: 700px; 
+    margin: auto; 
+    border: 2px solid #401a1a;
+    padding: 20px;
+}
+
+footer { 
+    border-top: 2px solid #3351bc;
+    padding: 20px;
+}
